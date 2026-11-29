@@ -1,8 +1,17 @@
 {
   "source": "https://note.com/api/v2/creators/utokyo_ftec/contents?kind=note&page=1",
   "rss_fallback": "https://note.com/utokyo_ftec/rss",
-  "updated_at": "2026-11-29T08:14:46+00:00",
+  "updated_at": "2026-11-29T08:54:09+00:00",
   "posts": [
+    {
+      "title": "11月週間活動報告③",
+      "url": "https://note.com/utokyo_ftec/n/n2c1c70ed2690",
+      "date_iso": "2026-11-29",
+      "date_display": "2026.11.29",
+      "excerpt": "こんにちは！東京大学F-tecです。 駒場祭はとっくに過ぎました、駒場祭当日も作業していました、それぐらい今作業が楽しいですね（ペラが） ってことで今週の活動報告です！ 11/16〜11/22に取り組んだモノ",
+      "image": "../assets/note-images/n2c1c70ed2690.webp",
+      "source_image": "https://assets.st-note.com/production/uploads/images/342341064/rectangle_large_type_2_9469981b63e455bb4b326d652b3a39f7.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "title": "11月週間活動報告②",
       "url": "https://note.com/utokyo_ftec/n/n13e730748a19",
@@ -20,15 +29,6 @@
       "excerpt": "こんにちは、F-tecです！ 若干肌寒くなりましたね 私は普段パーカーを着ていますが、高校1年からずっとこれなので、なんだか、なつかしさを感じます（） ってことで今週の活動報告です",
       "image": "../assets/note-images/n341ee69df48c.webp",
       "source_image": "https://assets.st-note.com/production/uploads/images/342309965/rectangle_large_type_2_dd69cdb696b8faf7fdc4a55b89ac33bc.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "title": "10月週間活動報告④",
-      "url": "https://note.com/utokyo_ftec/n/nc11bc44ccd06",
-      "date_iso": "2026-11-29",
-      "date_display": "2026.11.29",
-      "excerpt": "こんにちは、F-tecです！ あっという間に10月終わってしまいましたが、秋が本当に感じられるんでしょうか（去年は普通に暑かった記憶があります） ってことで今週の活動報告です！",
-      "image": "../assets/note-images/nc11bc44ccd06.webp",
-      "source_image": "https://assets.st-note.com/production/uploads/images/342292948/rectangle_large_type_2_dfeb03f16369f7b02cee0b8d00a1ad3b.jpeg?fit=bounds&quality=85&width=1280"
     }
   ]
 }
