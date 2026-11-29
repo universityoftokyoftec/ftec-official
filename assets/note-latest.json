@@ -1,8 +1,17 @@
 {
   "source": "https://note.com/api/v2/creators/utokyo_ftec/contents?kind=note&page=1",
   "rss_fallback": "https://note.com/utokyo_ftec/rss",
-  "updated_at": "2026-11-28T23:38:38+00:00",
+  "updated_at": "2026-11-29T06:55:19+00:00",
   "posts": [
+    {
+      "title": "10月週間活動報告④",
+      "url": "https://note.com/utokyo_ftec/n/nc11bc44ccd06",
+      "date_iso": "2026-11-29",
+      "date_display": "2026.11.29",
+      "excerpt": "こんにちは、F-tecです！ あっという間に10月終わってしまいましたが、秋が本当に感じられるんでしょうか（去年は普通に暑かった記憶があります） ってことで今週の活動報告です！",
+      "image": "../assets/note-images/nc11bc44ccd06.webp",
+      "source_image": "https://assets.st-note.com/production/uploads/images/342292948/rectangle_large_type_2_dfeb03f16369f7b02cee0b8d00a1ad3b.jpeg?fit=bounds&quality=85&width=1280"
+    },
     {
       "title": "10月週間活動報告③",
       "url": "https://note.com/utokyo_ftec/n/n7a6682982d52",
@@ -20,15 +29,6 @@
       "excerpt": "こんにちは、F-tecです！ 最近漸く授業が本格化して、いろいろ忙しくなってきてしまいました💦 授業を切って鳥人間をやりたいところですが、そうもいかず… 大学は鳥人間にやさしくないデスネ ってことで、今週の活動報告です！ 10/12〜10/18に取り組んだモノ",
       "image": "../assets/note-images/na68c5fd0d962.webp",
       "source_image": "https://assets.st-note.com/production/uploads/images/330867246/rectangle_large_type_2_90eca243f71a7e4bf82629799ab9a31a.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "title": "10月週間活動報告①",
-      "url": "https://note.com/utokyo_ftec/n/n8f91cdd31e07",
-      "date_iso": "2026-10-12",
-      "date_display": "2026.10.12",
-      "excerpt": "こんにちは、F-tecです！ 気づけば10月。大学の授業が始まり、夏休みのようにずっと作業場にいるわけにもいかなくなりました。とはいえ、来年の鳥人間コンテストに向けて、やるべきことは待ってくれません。授業と製作、なんとか両立していきたいところです……。 ということで、今週の活動報告です！！ 今週取り…",
-      "image": "../assets/note-images/n8f91cdd31e07.webp",
-      "source_image": "https://assets.st-note.com/production/uploads/images/323801242/rectangle_large_type_2_2c1bd3e3013f7c3a71785666aa88ede6.png?fit=bounds&quality=85&width=1280"
     }
   ]
 }
