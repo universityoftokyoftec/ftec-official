@@ -1,8 +1,17 @@
 {
   "source": "https://note.com/api/v2/creators/utokyo_ftec/contents?kind=note&page=1",
   "rss_fallback": "https://note.com/utokyo_ftec/rss",
-  "updated_at": "2026-11-29T07:20:23+00:00",
+  "updated_at": "2026-11-29T07:47:16+00:00",
   "posts": [
+    {
+      "title": "11月週間活動報告①",
+      "url": "https://note.com/utokyo_ftec/n/n341ee69df48c",
+      "date_iso": "2026-11-29",
+      "date_display": "2026.11.29",
+      "excerpt": "こんにちは、F-tecです！ 若干肌寒くなりましたね 私は普段パーカーを着ていますが、高校1年からずっとこれなので、なんだか、なつかしさを感じます（） ってことで今週の活動報告です",
+      "image": "../assets/note-images/n341ee69df48c.webp",
+      "source_image": "https://assets.st-note.com/production/uploads/images/342309965/rectangle_large_type_2_dd69cdb696b8faf7fdc4a55b89ac33bc.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "title": "10月週間活動報告④",
       "url": "https://note.com/utokyo_ftec/n/nc11bc44ccd06",
@@ -20,15 +29,6 @@
       "excerpt": "こんにちは、F-tecです！ 最近肌寒くなりましたね、大学の銀杏も匂いが付き始めました。 徐々に作業場を借り始めた2月を思い出しました（笑） ってことで、今週の活動報告です！",
       "image": "../assets/note-images/n7a6682982d52.webp",
       "source_image": "https://assets.st-note.com/production/uploads/images/330892772/rectangle_large_type_2_055885ad68e39fe989b9ca243a9978ab.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "title": "10月週間活動報告②",
-      "url": "https://note.com/utokyo_ftec/n/na68c5fd0d962",
-      "date_iso": "2026-11-01",
-      "date_display": "2026.11.01",
-      "excerpt": "こんにちは、F-tecです！ 最近漸く授業が本格化して、いろいろ忙しくなってきてしまいました💦 授業を切って鳥人間をやりたいところですが、そうもいかず… 大学は鳥人間にやさしくないデスネ ってことで、今週の活動報告です！ 10/12〜10/18に取り組んだモノ",
-      "image": "../assets/note-images/na68c5fd0d962.webp",
-      "source_image": "https://assets.st-note.com/production/uploads/images/330867246/rectangle_large_type_2_90eca243f71a7e4bf82629799ab9a31a.png?fit=bounds&quality=85&width=1280"
     }
   ]
 }
