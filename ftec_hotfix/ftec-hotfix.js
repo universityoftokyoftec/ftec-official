@@ -1,6 +1,5 @@
-/* F-tec inline hotfix v18: remove decorative arrows from links/buttons.
-   Carousel prev/next controls keep their arrows because they are the
-   control itself. */
+/* F-tec inline hotfix v18: remove arrows from links/buttons,
+   including carousel prev/next controls (they use text labels). */
 (() => {
   'use strict';
 
@@ -11,14 +10,7 @@
   let queued = false;
   let observer = null;
 
-  function isCarouselControl(element) {
-    const label = element.getAttribute('aria-label') || '';
-    return element.className.includes('carousel') ||
-      label.startsWith('前') || label.startsWith('次');
-  }
-
   function stripArrows(element) {
-    if (isCarouselControl(element)) return;
     element.querySelectorAll('.ftec-arrow-slot').forEach((node) => node.remove());
     element.querySelectorAll('span, i, b, em, strong, small').forEach((node) => {
       const text = (node.textContent || '').trim();

@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 VERSION = "20260802-17"  # kept: deploy workflow greps this string
 STYLE_ID = "ftec-hotfix-inline"
 SCRIPT_ID = "ftec-hotfix-inline-script"
-ARROW_CHARS = "←→↗➡➜➝➞⟶⟹⇢⇥›»＞﹥⤴➤➥➦➧➨➩➪➫➬➭➮➯➱⮕"
+ARROW_CHARS = "←→↓↑↗➡➜➝➞⟶⟹⇢⇥›»＞﹥⤴➤➥➦➧➨➩➪➫➬➭➮➯➱⮕"
 ARROW_RE = re.compile(f"[{re.escape(ARROW_CHARS)}\\ufe0e\\ufe0f]")
 ARROW_ONLY_NODE_RE = re.compile(
     rf'<(?P<tag>span|i|b|em|strong|small)(?P<attrs>[^>]*)>\s*[{re.escape(ARROW_CHARS)}\ufe0e\ufe0f]+\s*</(?P=tag)>',
@@ -30,12 +30,6 @@ def attr_value(attrs: str, name: str) -> str:
     return next((group for group in match.groups() if group is not None), '')
 
 
-def _is_carousel_control(attrs: str) -> bool:
-    label = attr_value(attrs, 'aria-label')
-    classes = attr_value(attrs, 'class')
-    return 'carousel' in classes or label.startswith('前') or label.startswith('次')
-
-
 def _strip_arrows_from_body(body: str) -> str:
     body = ARROW_ONLY_NODE_RE.sub('', body)
     body = re.sub(r'<span class="ftec-arrow-slot"[^>]*>.*?</span>', '', body, flags=re.I | re.S)
@@ -45,8 +39,6 @@ def _strip_arrows_from_body(body: str) -> str:
 
 def normalize_anchor(match: re.Match[str]) -> str:
     open_tag, attrs, body, close_tag = match.group('open', 'attrs', 'body', 'close')
-    if _is_carousel_control(attrs):
-        return match.group(0)
     if not ARROW_RE.search(body) and 'ftec-arrow-slot' not in body:
         return match.group(0)
     return open_tag + _strip_arrows_from_body(body) + close_tag
@@ -54,8 +46,6 @@ def normalize_anchor(match: re.Match[str]) -> str:
 
 def normalize_button(match: re.Match[str]) -> str:
     open_tag, attrs, body, close_tag = match.group('open', 'attrs', 'body', 'close')
-    if _is_carousel_control(attrs):
-        return match.group(0)
     if not ARROW_RE.search(body) and 'ftec-arrow-slot' not in body:
         return match.group(0)
     return open_tag + _strip_arrows_from_body(body) + close_tag

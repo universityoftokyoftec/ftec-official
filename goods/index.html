@@ -990,37 +990,6 @@ body.ftec-menu-open { overflow: hidden; }
   transform:scale(.98);
 }
 
-.goods-shirt-carousel__arrow{
-  position:absolute;
-  z-index:3;
-  top:50%;
-  width:46px;
-  height:46px;
-  margin-top:-23px;
-  border:1px solid rgba(3,17,54,.16);
-  border-radius:50%;
-  background:rgba(255,255,255,.9);
-  color:var(--navy);
-  cursor:pointer;
-  font-size:18px;
-  transition:background .2s,border-color .2s,transform .2s;
-}
-
-.goods-shirt-carousel__arrow:hover{
-  background:var(--navy);
-  border-color:var(--navy);
-  color:#fff;
-  transform:scale(1.04);
-}
-
-.goods-shirt-carousel__arrow--prev{
-  left:20px;
-}
-
-.goods-shirt-carousel__arrow--next{
-  right:20px;
-}
-
 .goods-shirt-carousel__counter{
   position:absolute;
   z-index:3;
@@ -1352,20 +1321,6 @@ body.ftec-menu-open { overflow: hidden; }
     grid-template-columns:1fr;
   }
 
-  .goods-shirt-carousel__arrow{
-    width:40px;
-    height:40px;
-    margin-top:-20px;
-  }
-
-  .goods-shirt-carousel__arrow--prev{
-    left:10px;
-  }
-
-  .goods-shirt-carousel__arrow--next{
-    right:10px;
-  }
-
   .goods-shirt__price{
     grid-template-columns:auto 1fr;
   }
@@ -1382,7 +1337,6 @@ body.ftec-menu-open { overflow: hidden; }
 
 @media(prefers-reduced-motion:reduce){
   .goods-shirt-carousel__stage img,
-  .goods-shirt-carousel__arrow,
   .goods-shirt-color span{
     transition:none;
   }
@@ -1496,20 +1450,6 @@ body.ftec-menu-open { overflow: hidden; }
             loading="lazy"
             decoding="async"
           >
-
-          <button
-            class="goods-shirt-carousel__arrow goods-shirt-carousel__arrow--prev"
-            type="button"
-            aria-label="前の色を表示"
-            data-shirt-prev
-          >←</button>
-
-          <button
-            class="goods-shirt-carousel__arrow goods-shirt-carousel__arrow--next"
-            type="button"
-            aria-label="次の色を表示"
-            data-shirt-next
-          >→</button>
 
           <div class="goods-shirt-carousel__counter" aria-live="polite">
             <span id="goods-shirt-current-number">1</span>
@@ -1964,8 +1904,6 @@ body.ftec-menu-open { overflow: hidden; }
   const image = document.getElementById('goods-shirt-image');
   const colorName = document.getElementById('goods-shirt-color-name');
   const currentNumber = document.getElementById('goods-shirt-current-number');
-  const previousButton = document.querySelector('[data-shirt-prev]');
-  const nextButton = document.querySelector('[data-shirt-next]');
   const selectors = Array.from(document.querySelectorAll('[data-shirt-index]'));
 
   if (
@@ -1973,8 +1911,6 @@ body.ftec-menu-open { overflow: hidden; }
     !image ||
     !colorName ||
     !currentNumber ||
-    !previousButton ||
-    !nextButton ||
     selectors.length === 0
   ) return;
 
@@ -2063,16 +1999,6 @@ body.ftec-menu-open { overflow: hidden; }
       render(currentIndex + 1, false);
     }, 4000);
   };
-
-  previousButton.addEventListener('click', () => {
-    render(currentIndex - 1);
-    startAutoPlay();
-  });
-
-  nextButton.addEventListener('click', () => {
-    render(currentIndex + 1);
-    startAutoPlay();
-  });
 
   selectors.forEach((button) => {
     button.addEventListener('click', () => {
