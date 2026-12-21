@@ -277,16 +277,24 @@ body.ftec-menu-open { overflow: hidden; }
 @media(max-width:560px){#crowdfunding.support-feature--crowdfunding{padding:40px 22px 46px}#crowdfunding .support-feature__copy h2{font-size:clamp(30px,9.5vw,40px)}.crowdfunding-progress{padding:24px 8px}}
 </style>
 <style id="ftec-crowdfunding-supporters-style">
-#crowdfunding-supporters{padding-top:8px}
-.crowdfunding-supporters__intro{color:var(--muted);font-size:14px;line-height:2.2;max-width:860px;margin:0 0 36px}
-.crowdfunding-supporters__intro p{margin:0 0 18px}.crowdfunding-supporters__intro p:last-child{margin-bottom:0}.crowdfunding-supporters__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.crowdfunding-supporters__project{background:#fff;border:1px solid var(--line);padding:30px 28px}
-.crowdfunding-supporters__project h3{font-family:var(--serif);font-size:19px;font-weight:500;line-height:1.7;margin:0 0 22px}
+#crowdfunding-supporters{border-top:0;margin-top:-34px;padding:0 0 78px}
+.crowdfunding-supporters__intro{color:var(--muted);font-size:15px;line-height:2.35;max-width:860px;margin:0 0 44px}
+.crowdfunding-supporters__intro p{margin:0 0 18px}
+.crowdfunding-supporters__intro p:last-child{margin-bottom:0}
+.crowdfunding-supporters__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);overflow:hidden}
+.crowdfunding-supporters__project{background:var(--paper);padding:34px 30px;position:relative}
+.crowdfunding-supporters__project:after{background:linear-gradient(90deg,var(--blue),#7bc8eb);content:"";width:calc(100% - 60px);height:3px;position:absolute;bottom:0;left:30px}
+.crowdfunding-supporters__number{color:var(--blue);letter-spacing:.16em;font-size:10px;display:block;margin-bottom:18px}
+.crowdfunding-supporters__mark{color:var(--blue);letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px;font-size:10px;font-weight:700}
+.crowdfunding-supporters__project h3{font-family:var(--serif);font-size:clamp(18px,1.7vw,25px);font-weight:500;line-height:1.55;margin:0 0 18px}
 .crowdfunding-supporters__project h3 a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#115ccc55}
-.crowdfunding-supporters__description{color:var(--muted);font-size:13px;line-height:2.1;margin:0 0 22px}.crowdfunding-supporters__closing{color:var(--muted);font-size:14px;line-height:2.2;max-width:860px;margin:36px 0 0}.crowdfunding-supporters__list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.crowdfunding-supporters__list li{border:1px solid var(--line);border-radius:100px;padding:7px 14px;font-size:13px;line-height:1.6;background:var(--paper)}
+.crowdfunding-supporters__description{color:var(--muted);font-size:13px;line-height:2.1;margin:0 0 24px}
+.crowdfunding-supporters__list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.crowdfunding-supporters__list li{border-bottom:1px solid var(--line);padding:9px 2px;font-size:14px;line-height:1.7}
 .crowdfunding-supporters__list li.crowdfunding-supporters__others{color:var(--muted)}
+.crowdfunding-supporters__closing{color:var(--muted);font-size:15px;line-height:2.35;max-width:860px;margin:44px 0 0}
 @media(max-width:1000px){.crowdfunding-supporters__grid{grid-template-columns:1fr}}
+@media(max-width:760px){#crowdfunding-supporters{padding-bottom:56px}.crowdfunding-supporters__project{padding:28px 24px}.crowdfunding-supporters__project:after{width:calc(100% - 48px);left:24px}}
 </style>
 </head>
 <body>
@@ -314,16 +322,19 @@ body.ftec-menu-open { overflow: hidden; }
 </div>
 <div class="crowdfunding-supporters__grid">
 <article class="crowdfunding-supporters__project">
+<span class="crowdfunding-supporters__number">01</span><p class="crowdfunding-supporters__mark">CAMPFIRE PROJECT</p>
 <h3><a href="https://camp-fire.jp/projects/948624/view" target="_blank" rel="noopener noreferrer">もう一度、空へ。東京大学F-tec、鳥人間コンテスト2027に向けて</a></h3>
 <p class="crowdfunding-supporters__description">鳥人間コンテスト2027に向けた新たな機体製作のため、12名の皆さまから合計405,000円のご支援をいただきました。次なる挑戦への温かい応援に、心より感謝申し上げます。</p>
 <ul class="crowdfunding-supporters__list"><li>きり 様</li><li>妖怪博士 様</li><li>麒麟獅子舞フェスタ実行委員会 様</li><li>Kawashima Sumie 様</li><li>Ogawa Akiko 様</li><li>Hoi_koro 様</li><li>人類の夢サポーター 様</li><li>山中　隆 様</li><li>きぬえ 様</li><li class="crowdfunding-supporters__others">他3名の皆さま</li></ul>
 </article>
 <article class="crowdfunding-supporters__project">
+<span class="crowdfunding-supporters__number">02</span><p class="crowdfunding-supporters__mark">CAMPFIRE PROJECT</p>
 <h3><a href="https://camp-fire.jp/projects/943274/view" target="_blank" rel="noopener noreferrer">飛ばせなかった悔しさを力に。東大F-tec、鳥コン2026へ</a></h3>
 <p class="crowdfunding-supporters__description">鳥人間コンテスト2026に向けた機体「たんせい零號」の製作のため、9名の皆さまから合計376,111円のご支援をいただきました。皆さまのご支援を受けて製作した機体は、鳥人間コンテスト2026で飛行することができました。改めて、深く御礼申し上げます。</p>
 <ul class="crowdfunding-supporters__list"><li>YY 様</li><li>Shoyama 様</li><li>こにたん 様</li><li>tekeri 様</li><li>芦澤慎一（東京大学大学院 情報学環 教育部） 様</li><li>小塩直紀 様</li><li>竹迫良範 様</li><li class="crowdfunding-supporters__others">他2名の皆さま</li></ul>
 </article>
 <article class="crowdfunding-supporters__project">
+<span class="crowdfunding-supporters__number">03</span><p class="crowdfunding-supporters__mark">CAMPFIRE PROJECT</p>
 <h3><a href="https://camp-fire.jp/projects/874248/view" target="_blank" rel="noopener noreferrer">【10年ぶりの挑戦】東大から空へ！鳥人間コンテストへの挑戦</a></h3>
 <p class="crowdfunding-supporters__description">再結成直後の活動基盤づくりのため、8名の皆さまから合計52,000円のご支援をいただきました。何もないところからの出発を支えてくださり、誠にありがとうございました。</p>
 <ul class="crowdfunding-supporters__list"><li>7735go for it !! 様</li><li>a.k 様</li><li>カヨ〜ン 様</li><li>しろしろ 様</li><li>り 様</li><li>FY2000 様</li><li>山中　隆 様</li><li class="crowdfunding-supporters__others">他1名の皆さま</li></ul>
