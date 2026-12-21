@@ -54,10 +54,7 @@
 
     const title = createElement('h3', '', post.title || '最新の記事');
     const excerpt = createElement('p', '', post.excerpt || '');
-    const arrow = createElement('b', '', '↗');
-    arrow.setAttribute('aria-hidden', 'true');
-
-    body.append(meta, title, excerpt, arrow);
+    body.append(meta, title, excerpt);
     card.append(imageBox, body);
     return card;
   }

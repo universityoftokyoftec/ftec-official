@@ -69,12 +69,6 @@
     );
     imageLink.appendChild(image);
 
-    const top = createElement('div', 'news-card__top');
-    top.append(
-      createElement('span', '', String(index + 1).padStart(2, '0')),
-      createElement('p', '', 'F-TEC NOTE')
-    );
-
     const body = document.createElement('div');
 
     const time = createElement(
@@ -93,13 +87,7 @@
       createElement('p', '', post.excerpt || '')
     );
 
-    const arrow = createElement('a', '', '↗');
-    arrow.href = href;
-    arrow.target = '_blank';
-    arrow.rel = 'noopener noreferrer';
-    arrow.setAttribute('aria-label', `${title}をnoteで読む`);
-
-    article.append(imageLink, top, body, arrow);
+    article.append(imageLink, body);
     return article;
   };
 
